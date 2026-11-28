@@ -3,14 +3,13 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://python.org)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)](https://jupyter.org)
 [![DOI](https://img.shields.io/badge/DOI-10.2478%2Fbile--2025--0008-blue)](https://doi.org/10.2478/bile-2025-0008)
-[![R Reference](https://img.shields.io/badge/R%20Source-ls--git--17-276DC3?logo=r)](https://github.com/ls-git-17/ml_in_diabetes_diagnosis)
 
 A **complete, faithful Python reproduction** of the paper:
 
 > Rosińska, A., & Smaga, Ł. (2025). *Application of machine learning in diabetes diagnosis.*
 > **Biometrical Letters**, 62(2), 113–140. [DOI: 10.2478/bile-2025-0008](https://doi.org/10.2478/bile-2025-0008)
 
-This repository translates every R script from the [official authors' repository](https://github.com/ls-git-17/ml_in_diabetes_diagnosis) into a clean, end-to-end Python pipeline — preserving exact methodology, random seeds, train/test splits, hyperparameter grids, and evaluation metrics — then benchmarks the results against the original paper values and provides a thorough cross-language gap analysis.
+This repository translates the paper's R pipeline into a clean, end-to-end Python pipeline — preserving exact methodology, random seeds, train/test splits, hyperparameter grids, and evaluation metrics — then benchmarks the results against the original paper values and provides a thorough cross-language gap analysis.
 
 ---
 
