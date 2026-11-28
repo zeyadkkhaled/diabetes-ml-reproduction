@@ -1,0 +1,20 @@
+{
+  "n_rows": 100000,
+  "n_cols": 9,
+  "diabetes_counts": {
+    "0": 91500,
+    "1": 8500
+  },
+  "diabetes_prop": {
+    "0": 0.915,
+    "1": 0.085
+  },
+  "median_age_no_diabetes": 40.0,
+  "median_age_diabetes": 62.0,
+  "median_bmi_no_diabetes": 27.32,
+  "median_bmi_diabetes": 29.97,
+  "median_hba1c_no_diabetes": 5.8,
+  "median_hba1c_diabetes": 6.6,
+  "median_glucose_no_diabetes": 140.0,
+  "median_glucose_diabetes": 160.0
+}
